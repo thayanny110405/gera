@@ -1,0 +1,12 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+input, textarea {
+  transition: all 0.2s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(34,197,94,0.3);
+}
